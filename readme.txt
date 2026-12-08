@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/yOd1JU9MQe?utm_source=wordpress.org&ut
 Tags: mandrill, mailchimp, email, smtp, wp_mail
 Requires PHP: 8.2
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.7.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
